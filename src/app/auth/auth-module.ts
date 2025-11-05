@@ -5,6 +5,7 @@ import { AuthRoutingModule } from './auth-routing-module';
 import { Login } from './components/login/login';
 import { Register } from './components/register/register';
 import { Perfil } from './components/perfil/perfil';
+import { ReactiveFormsModule } from '@angular/forms';
 
 
 @NgModule({
@@ -15,7 +16,8 @@ import { Perfil } from './components/perfil/perfil';
   ],
   imports: [
     CommonModule,
-    AuthRoutingModule
+    AuthRoutingModule,
+    ReactiveFormsModule
   ]
 })
 export class AuthModule { }

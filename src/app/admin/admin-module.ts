@@ -3,11 +3,14 @@ import { CommonModule } from '@angular/common';
 
 import { AdminRoutingModule } from './admin-routing-module';
 import { Cliente } from './components/cliente/cliente';
+import { Perfil } from '../auth/components/perfil/perfil';
+import { Layout } from './layout/layout';
 
 
 @NgModule({
   declarations: [
-    Cliente
+    Cliente,
+    Layout
   ],
   imports: [
     CommonModule,
